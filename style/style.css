@@ -1,0 +1,141 @@
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    body{
+        min-height: 100vh;
+        width: 100vw;
+        background-color: hsl(30, 38%, 92%);
+
+        display: flex;
+        flex-direction: column;
+    }
+    .page-content{
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .image-p-mobile{
+        height: 250px;
+        width: 250px;
+        background-image: url(/images/image-product-mobile.jpg);
+        border-top-right-radius: 8px;
+        border-top-left-radius: 8px;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+    .main-container{
+        display: block;
+        height: 515px;
+        width: 250px;
+        background-color:hsl(0, 0%, 100%);
+        border-radius: 8px;
+    }
+    .description{
+        margin: auto;
+        height: 265px;
+        width: 215px;
+    }
+    p:nth-child(1){
+        margin-top: 12px;
+        margin-bottom: 12px;
+        color: hsl(228, 12%, 48%);
+        font-family: 'Montserrat', sans-serif;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+    h2:nth-child(2){
+        color: hsl(212, 21%, 14%);
+        line-height: 1.0;
+        margin-bottom: 12px;
+        font-family: 'Fraunces', serif;
+    }
+    p:nth-child(3){
+        color: hsl(228, 12%, 48%);
+        font-family: 'Montserrat', sans-serif;
+        font-size: 11px;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+    p:nth-child(5){
+        text-decoration: line-through;
+        color: hsl(228, 12%, 48%);
+        font-family: 'Montserrat', sans-serif;
+        font-size: 12px;
+    }
+    h2:nth-child(4){
+        color: hsl(158, 36%, 37%);
+        font-family: 'Fraunces', serif;
+        font-weight: 700;
+    }
+    .price{
+        display: inline;
+    }
+    button{
+        margin-top: 12px;
+        margin-bottom: 12px;
+        background-color: hsl(158, 36%, 37%);
+        height: 35px;
+        width: 200px;
+        color: hsl(0, 0%, 100%);
+        border: none;
+        border-radius: 8px;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 11px;
+    }
+    .icon-cart{
+        width: 10px;
+        margin-right: 5px;
+    }
+    button:active{
+        cursor: pointer;
+        background-color: hsl(158, 42%, 18%);
+    }
+    footer{
+        margin-top: auto;
+    }
+
+    /* Desktop View*/
+    @media (min-width: 1024px) {
+
+        .main-container{
+            display: flex;
+            flex-direction: row;
+            height: 300px;
+            width: 400px;
+            background-color:hsl(0, 0%, 100%);
+            border-radius: 8px;
+        }
+        .image-p-mobile{
+            height: 300px;
+            width: 200px;
+            background-image: url(/images/image-product-desktop.jpg);
+            border-radius: 0;
+            border-bottom-left-radius: 8px;
+            border-top-left-radius: 8px;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .description{
+            height: 265px;
+            width: 170px;
+        }
+        p:nth-child(1){
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        p:nth-child(3){
+            font-size: 10px;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        p:nth-child(5){
+            font-size: 10px;
+        }
+        button{
+            width: 170px;
+            font-size: 11px;
+        }
+    }
